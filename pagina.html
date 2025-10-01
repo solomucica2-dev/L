@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>El Peliculero — Harry Potter</title>
+<style>
+  :root{
+    --bg:#071026;
+    --card:#0b1220;
+    --accent:#ff4d4d;
+    --accent-2:#ff7a7a;
+    --text:#e6eef8;
+    --muted:#9aa4b2;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    min-height:100vh;
+    font-family: Inter, Arial, Helvetica, sans-serif;
+    background: linear-gradient(180deg,#041224 0%, #071026 100%);
+    color:var(--text);
+    display:flex;
+    align-items:flex-start;
+    justify-content:center;
+    padding:28px;
+  }
+
+  .wrap{
+    width:100%;
+    max-width:980px;
+    border-radius:16px;
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    padding:26px;
+    box-shadow: 0 8px 30px rgba(2,6,23,0.7);
+    border:1px solid rgba(255,255,255,0.03);
+  }
+
+  header{
+    display:flex;
+    gap:16px;
+    align-items:center;
+    justify-content:space-between;
+    margin-bottom:18px;
+  }
+  .brand{
+    display:flex;
+    gap:14px;
+    align-items:center;
+  }
+  .logo{
+    width:72px;
+    height:72px;
+    border-radius:12px;
+    display:grid;
+    place-items:center;
+    font-weight:800;
+    font-size:20px;
+    background:linear-gradient(135deg,var(--accent),var(--accent-2));
+    color:#08121a;
+    box-shadow: 0 6px 18px rgba(255,77,77,0.12);
+  }
+  h1{margin:0;font-size:22px}
+  p.lead{margin:0;color:var(--muted);font-size:14px}
+
+  main{
+    display:grid;
+    grid-template-columns:1fr 380px;
+    gap:18px;
+    margin-top:18px;
+  }
+
+  .card{
+    background:var(--card);
+    border-radius:12px;
+    padding:16px;
+    border:1px solid rgba(255,255,255,0.02);
+  }
+
+  .characters img, .poster img{
+    width:100%;
+    border-radius:10px;
+    margin:8px 0;
+  }
+
+  ol{
+    margin:10px 0;
+    padding-left:20px;
+  }
+  li{margin-bottom:10px}
+  a{color:var(--accent-2);}
+
+  footer{
+    margin-top:18px;
+    color:var(--muted);
+    font-size:13px;
+    text-align:center;
+  }
+
+  @media (max-width:900px){
+    main{grid-template-columns:1fr}
+    .brand .logo{width:56px;height:56px}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">EP</div>
+        <div>
+          <h1>El Peliculero</h1>
+          <p class="lead">Archivo de la saga Harry Potter</p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- INTRO -->
+      <section class="card">
+        <h2>Historia general</h2>
+        <p>
+          La saga de Harry Potter sigue la vida de un joven mago que descubre su destino
+          en el mundo mágico. A lo largo de siete libros y ocho películas, Harry y sus amigos 
+          enfrentan aventuras, misterios y la lucha contra el mago oscuro Lord Voldemort.
+        </p>
+
+        <div class="poster">
+          <img src="https://upload.wikimedia.org/wikipedia/en/3/3f/Harry_Potter_and_the_Philosopher%27s_Stone_banner.jpg" alt="Póster de Harry Potter y la Piedra Filosofal">
+        </div>
+
+        <h3>Películas en orden con tráiler</h3>
+        <ol>
+          <li>Harry Potter y la Piedra Filosofal (2001) — 
+            <a href="https://www.youtube.com/watch?v=VyHV0BRtdxo" target="_blank">Ver tráiler</a>
+          </li>
+          <li>Harry Potter y la Cámara Secreta (2002) — 
+            <a href="https://www.youtube.com/watch?v=1bq0qff4iF8" target="_blank">Ver tráiler</a>
+          </li>
+          <li>Harry Potter y el Prisionero de Azkaban (2004) — 
+            <a href="https://www.youtube.com/watch?v=lAxgztbYDbs" target="_blank">Ver tráiler</a>
+          </li>
+          <li>Harry Potter y el Cáliz de Fuego (2005) — 
+            <a href="https://www.youtube.com/watch?v=3EGojp4Hh6I" target="_blank">Ver tráiler</a>
+          </li>
+          <li>Harry Potter y la Orden del Fénix (2007) — 
+            <a href="https://www.youtube.com/watch?v=y6ZW7KXaXYk" target="_blank">Ver tráiler</a>
+          </li>
+          <li>Harry Potter y el Misterio del Príncipe (2009) — 
+            <a href="https://www.youtube.com/watch?v=tAiy66Xrsz4" target="_blank">Ver tráiler</a>
+          </li>
+          <li>Harry Potter y las Reliquias de la Muerte: Parte 1 (2010) — 
+            <a href="https://www.youtube.com/watch?v=MxqsmsA8y5k" target="_blank">Ver tráiler</a>
+          </li>
+          <li>Harry Potter y las Reliquias de la Muerte: Parte 2 (2011) — 
+            <a href="https://www.youtube.com/watch?v=mObK5XD8udk" target="_blank">Ver tráiler</a>
+          </li>
+        </ol>
+      </section>
+
+      <!-- CHARACTERS -->
+      <aside class="card characters">
+        <h2>Personajes principales</h2>
+        <p>Algunos de los personajes más representativos de la saga:</p>
+
+        <h4>Harry Potter</h4>
+        <img src="https://upload.wikimedia.org/wikipedia/en/d/d7/Harry_Potter_character_poster.jpg" alt="Harry Potter">
+        <p>El elegido, protagonista de la saga. Su valentía y determinación marcan el rumbo de la historia.</p>
+
+        <h4>Hermione Granger</h4>
+        <img src="https://upload.wikimedia.org/wikipedia/en/d/d3/Hermione_Granger_poster.jpg" alt="Hermione Granger">
+        <p>Inteligente y audaz. Es la mente brillante que acompaña a Harry en cada aventura.</p>
+
+        <h4>Ron Weasley</h4>
+        <img src="https://upload.wikimedia.org/wikipedia/en/5/5e/Ron_Weasley_poster.jpg" alt="Ron Weasley">
+        <p>El amigo leal de Harry. Representa la importancia de la amistad y el apoyo incondicional.</p>
+
+        <h4>Lord Voldemort</h4>
+        <img src="https://upload.wikimedia.org/wikipedia/en/a/a3/Lordvoldemort.jpg" alt="Lord Voldemort">
+        <p>El villano principal. Su obsesión por el poder y la inmortalidad lo convierten en la mayor amenaza.</p>
+      </aside>
+    </main>
+
+    <footer>
+      © El Peliculero — Sagas de cine · Diseño en HTML & CSS
+    </footer>
+  </div>
+</body>
+</html>
